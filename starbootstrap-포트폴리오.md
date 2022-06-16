@@ -14,6 +14,15 @@ https://startbootstrap.com/previews/freelancer
 [포트폴리오 화면 설계서_csy-1.pdf](https://github.com/0-kim/2022-/files/8917003/_csy-1.pdf)
 
 
+## bootstrap
+bootstrap은 12분할 grid system이다.
+
+col-xs-* : 항상 가로로 배치
+col-sm-* : 768px 이하에서 세로로 표시 시작
+col-md-* : 992px 이하에서 세로로 표시 시작
+col-lg-* : 1200px 이하에서 세로로 표시 시작
+
+
 ## 진행과정
 <2022-06-09>
 1. 무료 다운로드
