@@ -18,8 +18,11 @@ https://startbootstrap.com/previews/freelancer
 bootstrap은 12분할 grid system이다.
 
 col-xs-* : 항상 가로로 배치
+
 col-sm-* : 768px 이하에서 세로로 표시 시작
+
 col-md-* : 992px 이하에서 세로로 표시 시작
+
 col-lg-* : 1200px 이하에서 세로로 표시 시작
 
 
